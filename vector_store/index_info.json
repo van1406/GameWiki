@@ -1,0 +1,76 @@
+{
+  "ingested_at": "2026-10-03T11:55:06+00:00",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_count": 620,
+  "min_score": 0.3,
+  "games": {
+    "forza_horizon_6": {
+      "name": "Forza Horizon 6",
+      "chunks": 228,
+      "files": [
+        "accessibility.txt",
+        "campaign.txt",
+        "car_classes.txt",
+        "car_meets.txt",
+        "car_recommendations.txt",
+        "cars.txt",
+        "eventlab.txt",
+        "festival_playlist.txt",
+        "gameplay_mechanics.txt",
+        "houses_and_garages.txt",
+        "how_to_guides.txt",
+        "japan_map.txt",
+        "locations.txt",
+        "multiplayer.txt",
+        "overview.txt",
+        "progression.txt",
+        "races.txt",
+        "rewards.txt",
+        "tuning.txt",
+        "upgrades.txt"
+      ]
+    },
+    "gta5": {
+      "name": "GTA 5",
+      "chunks": 142,
+      "files": [
+        "activities.txt",
+        "businesses.txt",
+        "characters.txt",
+        "gameplay_mechanics.txt",
+        "heists.txt",
+        "locations.txt",
+        "mission_guides.txt",
+        "missions.txt",
+        "story.txt",
+        "vehicles.txt",
+        "wanted_level.txt",
+        "weapons.txt"
+      ]
+    },
+    "minecraft": {
+      "name": "Minecraft",
+      "chunks": 250,
+      "files": [
+        "armor.txt",
+        "biomes.txt",
+        "crafting.txt",
+        "dimensions.txt",
+        "enchanting.txt",
+        "farming.txt",
+        "items.txt",
+        "mechanics.txt",
+        "mining.txt",
+        "mobs.txt",
+        "potions.txt",
+        "progression.txt",
+        "redstone.txt",
+        "structures.txt",
+        "tools_weapons.txt",
+        "transportation.txt",
+        "villagers.txt"
+      ]
+    }
+  },
+  "warnings": []
+}
